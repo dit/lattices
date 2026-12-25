@@ -46,7 +46,8 @@ test = [
 ]
 docs = [
     "ipython[nbconvert]",
-    "sphinx",
+    # Avoid legacy releases without an upper bound on supported Docutils versions.
+    "sphinx>=9",
 ]
 dev = [
     "lattices[test]",
